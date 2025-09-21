@@ -1,0 +1,47 @@
+body {
+    background-color: rgb(45, 45, 45);
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 1.5em;
+}
+
+h1 {
+    color: white;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+
+#myname {
+    color: rgb(203, 203, 203);
+    margin-left: 30px;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: white;
+    margin-left: 50%;
+}
+
+h6 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 50%;
+    font-size: 1.2em;
+    color: white;
+}
+
+#page-container {
+    /* background-color: purple; */
+    display: flex;
+}
+
+#content-container {
+    /* background-color: red; */
+}
+
+#controls-container {
+    /* background-color: blue; */
+}
+
